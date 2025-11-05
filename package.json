@@ -1,0 +1,15 @@
+{
+  "name": "weekday-sum-solution",
+  "version": "1.0.0",
+  "description": "JavaScript solution to compute weekday sums with missing day mean interpolation.",
+  "main": "src/solution.js",
+  "type": "module",
+  "scripts": {
+    "test": "set NODE_OPTIONS=--experimental-vm-modules && jest --coverage"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

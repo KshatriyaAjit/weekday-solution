@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1762314712872" clover="3.2.0">
+  <project timestamp="1762314712872" name="All files">
+    <metrics statements="20" coveredstatements="20" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1" elements="25" coveredelements="25" complexity="0" loc="20" ncloc="20" packages="1" files="1" classes="1"/>
+    <file name="solution.js" path="D:\weekday-solution\src\solution.js">
+      <metrics statements="20" coveredstatements="20" conditionals="4" coveredconditionals="4" methods="1" coveredmethods="1"/>
+      <line num="2" count="3" type="stmt"/>
+      <line num="3" count="3" type="stmt"/>
+      <line num="6" count="3" type="stmt"/>
+      <line num="7" count="15" type="stmt"/>
+      <line num="8" count="15" type="stmt"/>
+      <line num="9" count="15" type="stmt"/>
+      <line num="10" count="15" type="stmt"/>
+      <line num="14" count="3" type="stmt"/>
+      <line num="15" count="3" type="stmt"/>
+      <line num="16" count="21" type="cond" truecount="2" falsecount="0"/>
+      <line num="20" count="3" type="stmt"/>
+      <line num="21" count="14" type="stmt"/>
+      <line num="22" count="14" type="stmt"/>
+      <line num="23" count="14" type="stmt"/>
+      <line num="24" count="14" type="stmt"/>
+      <line num="27" count="14" type="cond" truecount="2" falsecount="0"/>
+      <line num="30" count="14" type="stmt"/>
+      <line num="31" count="7" type="stmt"/>
+      <line num="32" count="7" type="stmt"/>
+      <line num="36" count="3" type="stmt"/>
+    </file>
+  </project>
+</coverage>
